@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option csharp_namespace = "Inventory.Api";
+
+service InventarioService {
+  rpc VerificarCupo (CupoRequest) returns (CupoResponse);
+}
+
+message CupoRequest {
+  int32 eventoId = 1;
+}
+
+message CupoResponse {
+  bool disponible = 1;
+  int32 stockActual = 2;
+}

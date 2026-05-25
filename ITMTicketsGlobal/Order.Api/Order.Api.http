@@ -1,0 +1,9 @@
+POST https://localhost:7107/api/orders/buy
+Content-Type: application/json
+X-Correlation-ID: ITM-GALA-2026-TEST-001
+
+{
+  "eventoId": 2026,
+  "usuario": "Mariana",
+  "sede": "Medellín"
+}

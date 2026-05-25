@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Inventory.Api/Inventory.Api.csproj" />
+  <Project Path="Order.Api/Order.Api.csproj" />
+  <Project Path="Price.Api/Price.Api.csproj" />
+  <Project Path="Search.Api/Search.Api.csproj" />
+  <Project Path="YarpGateway.Api/YarpGateway.Api.csproj" />
+</Solution>
